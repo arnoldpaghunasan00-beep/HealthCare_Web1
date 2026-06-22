@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medicare - Meet Our Expert Doctors</title>
+    <link rel="stylesheet" href="../public/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        .doctors-intro {
+            padding: 140px 0 40px 0;
+            text-align: center;
+        }
+        .doctors-intro h2 {
+            font-size: 40px;
+            color: var(--secondary);
+        }
+        .doctors-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 32px;
+            margin: 40px 0 80px 0;
+        }
+        .doctor-card {
+            background: var(--white);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            border: 2px solid transparent;
+            transition: var(--transition);
+            text-align: center;
+            padding: 24px;
+        }
+        .doctor-card:hover {
+            transform: translateY(-8px);
+            border-color: var(--primary);
+        }
+        .doctor-img-container {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            margin: 0 auto 20px auto;
+            overflow: hidden;
+            background: var(--primary-light);
+        }
+        .doctor-img-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .doctor-card h4 {
+            font-size: 20px;
+            color: var(--secondary);
+            margin-bottom: 4px;
+        }
+        .doctor-card span {
+            font-size: 14px;
+            color: var(--primary);
+            font-weight: 600;
+            display: block;
+            margin-bottom: 16px;
+        }
+        .social-row {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            margin-top: 16px;
+        }
+        .social-icon {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background: var(--bg-light);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            color: var(--secondary);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+        .social-icon:hover {
+            background: var(--primary);
+            color: var(--white);
+        }
+
+        @media (max-width: 768px) {
+            header .cta-btn {
+                display: none !important;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Life<span>Medicare</span></a>
+            <ul class="nav-links">
+                <li><a href="../public/index.html" >Home</a></li>
+                <li><a href="../public/service.html">Services & AI Portal</a></li>
+                <li><a href="doctors.html" class="active">Our Experts</a></li>
+            </ul>
+            <a href="../public/service.html" class="cta-btn">Book Appointment</a>
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Doctors Presentation Deck -->
+    <section class="container">
+        <div class="doctors-intro">
+            <h2>Meet Our Expert Doctors</h2>
+            <p style="color: var(--text-muted); margin-top: 8px;">We aim to share comprehensive information about our certified care teams.</p>
+        </div>
+
+        <div class="doctors-grid">
+            <!-- Doctor Card 1 -->
+            <div class="doctor-card">
+                <div class="doctor-img-container">
+                    <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=300&q=80" alt="Dr. Martin">
+                </div>
+                <h4>Dr. Martin</h4>
+                <span>Neurology Specialist</span>
+                <p style="font-size: 14px; color: var(--text-muted);">Dedicated medical strategist focusing on clinical neuro-diagnostics.</p>
+                <div class="social-row">
+                    <a href="#" class="social-icon">in</a>
+                    <a href="#" class="social-icon">tw</a>
+                    <a href="#" class="social-icon">✉</a>
+                </div>
+            </div>
+
+            <!-- Doctor Card 2 -->
+            <div class="doctor-card" style="box-shadow: 0 10px 40px rgba(80, 81, 249, 0.15); border-color: rgba(80, 81, 249, 0.3);">
+                <div class="doctor-img-container">
+                    <img src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=300&q=80" alt="Dr. Kullek Dash">
+                </div>
+                <h4>Dr. Kullek Dash</h4>
+                <span>Cardiology Lead</span>
+                <p style="font-size: 14px; color: var(--text-muted);">Senior consultant in non-invasive structural monitoring pipelines.</p>
+                <div class="social-row">
+                    <a href="#" class="social-icon">in</a>
+                    <a href="#" class="social-icon">tw</a>
+                    <a href="#" class="social-icon">✉</a>
+                </div>
+            </div>
+
+            <!-- Doctor Card 3 -->
+            <div class="doctor-card">
+                <div class="doctor-img-container">
+                    <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=300&q=80" alt="Dr. Shelly">
+                </div>
+                <h4>Dr. Shelly</h4>
+                <span>Pediatric Specialist</span>
+                <p style="font-size: 14px; color: var(--text-muted);">Specialized pediatric physician delivering gentle, patient-first therapy solutions.</p>
+                <div class="social-row">
+                    <a href="#" class="social-icon">in</a>
+                    <a href="#" class="social-icon">tw</a>
+                    <a href="#" class="social-icon">✉</a>
+                </div>
+            </div>
+
+            <!-- Doctor Card 4 -->
+            <div class="doctor-card">
+                <div class="doctor-img-container">
+                    <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=300&q=80" alt="Dr. Andrew">
+                </div>
+                <h4>Dr. Andrew</h4>
+                <span>Internal Medicine</span>
+                <p style="font-size: 14px; color: var(--text-muted);">Expert clinical advisor managing macro-health profiles and dynamic lifestyle adjustments.</p>
+                <div class="social-row">
+                    <a href="#" class="social-icon">in</a>
+                    <a href="#" class="social-icon">tw</a>
+                    <a href="#" class="social-icon">✉</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <h3>Life Medicare</h3>
+                <p>Redefining healthcare access via scalable modern solutions.</p>
+                <p style="margin-top: 15px; font-size: 13px; opacity: 0.8;">Developed by Akimitsu Tech</p>
+            </div>
+            <div class="footer-links">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="../public/index.html">About Us</a></li>
+                    <li><a href="../public/service.html">Services</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">Security & Privacy</a></li>
+                    <li><a href="#">Contact Support</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../public/js/script.js"></script>
+</body>
+</html>
